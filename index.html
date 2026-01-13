@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<title>DTZ HUB</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#050505;
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:20px;
+}
+
+header h1{
+  color:#00ff66;
+  text-shadow:0 0 10px #00ff66;
+}
+
+header p{
+  max-width:600px;
+  margin:auto;
+  opacity:.9;
+}
+
+.owner{
+  margin-top:5px;
+  font-size:13px;
+  opacity:.7;
+}
+
+/* MESSAGE BOX */
+.message-box{
+  max-width:600px;
+  margin:20px auto;
+  padding:15px;
+  background:#0a0a0a;
+  border-radius:12px;
+  box-shadow:0 0 15px #00ff66;
+}
+
+.message-box textarea{
+  width:100%;
+  height:80px;
+  border-radius:8px;
+  border:none;
+  padding:10px;
+  outline:none;
+}
+
+.message-box button{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  background:red;
+  border:none;
+  color:#fff;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* MESSAGES */
+.messages{
+  max-width:600px;
+  margin:20px auto;
+}
+
+.msg-card{
+  background:#000;
+  border:2px solid #00ff66;
+  box-shadow:0 0 15px #00ff66;
+  border-radius:12px;
+  padding:10px;
+  margin-bottom:10px;
+}
+
+/* BOT SECTION */
+.bots{
+  max-width:900px;
+  margin:30px auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+  padding:10px;
+}
+
+.bot{
+  background:#000;
+  border:2px solid #00ff66;
+  box-shadow:0 0 20px #00ff66;
+  border-radius:15px;
+  padding:15px;
+  text-align:center;
+}
+
+.bot img{
+  width:100%;
+  border-radius:10px;
+}
+
+.bot h3{
+  margin:10px 0 5px;
+}
+
+.bot p{
+  font-size:14px;
+  opacity:.9;
+}
+
+.bot a{
+  display:block;
+  margin-top:10px;
+  padding:10px;
+  background:red;
+  color:#fff;
+  text-decoration:none;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+/* BUTTON BAR */
+.buttons{
+  max-width:600px;
+  margin:30px auto;
+  display:flex;
+  justify-content:space-around;
+}
+
+.buttons button{
+  background:red;
+  border:none;
+  color:#fff;
+  padding:12px;
+  border-radius:50%;
+  font-size:18px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  font-size:13px;
+  opacity:.6;
+}
+</style>
+</head>
+
+<body>
+
+<audio src="https://files.catbox.moe/26stdb.mpeg" autoplay loop></audio>
+
+<header>
+  <h1>DTZ HUB</h1>
+  <p>
+    hey welcome to DTZ HUB 💥<br>
+    හායී ලමයි මෙන්න ඔයාලට DTZ කැමති බොට් කෙනෙක් එකම තැනකින් හදා ගන්න හොද අවස්තාවක්...<br><br>
+    DTZ එකට කැමති අය DTZ වෙනුවෙන් පහලින් වචනයක් කියන් යන් 🥹🫶💗
+  </p>
+  <div class="owner">POWERD BY SITHUWA</div>
+</header>
+
+<!-- MESSAGE INPUT -->
+<div class="message-box">
+  <textarea id="msg" placeholder="DTZ ගැන ඔයාගේ message එක..."></textarea>
+  <button onclick="addMsg()">POST MESSAGE</button>
+</div>
+
+<!-- MESSAGES -->
+<div class="messages" id="messages"></div>
+
+<!-- BOT CARDS -->
+<div class="bots">
+
+  <div class="bot">
+    <img src="https://files.catbox.moe/bq1ozy.jpg">
+    <h3>DTZ MINI BOT V.3</h3>
+    <p>welcome to dtz mini bot v.3 new update 💬</p>
+    <a href="https://www.darktechzone.site/" target="_blank">PAIR SITE</a>
+  </div>
+
+  <div class="bot">
+    <img src="https://files.catbox.moe/ko1ia0.jpeg">
+    <h3>DTEC MINI BOT</h3>
+    <p>welcome to dtec whatsapp mini bot 💬</p>
+    <a href="https://dtecminiwhabot-3c700a9498d0.herokuapp.com/" target="_blank">PAIR SITE</a>
+  </div>
+
+  <div class="bot">
+    <img src="https://files.catbox.moe/146gtz.jpeg">
+    <h3>SULA MD WHATSAPP MINI</h3>
+    <p>welcome to sula md whatsapp mini bot 💬</p>
+    <a href="https://sula-md.site" target="_blank">PAIR SITE</a>
+  </div>
+
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+  <button onclick="clearMsgs()"><i class="fa-solid fa-trash"></i></button>
+  <button><i class="fa-solid fa-gear"></i></button>
+  <button onclick="window.open('https://youtube.com','_blank')"><i class="fa-brands fa-youtube"></i></button>
+  <button onclick="window.open('https://tiktok.com','_blank')"><i class="fa-brands fa-tiktok"></i></button>
+  <button onclick="window.open('https://telegram.org','_blank')"><i class="fa-brands fa-telegram'></i></button>
+</div>
+
+<footer>
+  © DTZ HUB | POWERD BY SITHUWA
+</footer>
+
+<script>
+function addMsg(){
+  const text = document.getElementById("msg").value;
+  if(!text) return;
+  const div = document.createElement("div");
+  div.className = "msg-card";
+  div.innerText = text;
+  document.getElementById("messages").prepend(div);
+  document.getElementById("msg").value = "";
+}
+
+function clearMsgs(){
+  document.getElementById("messages").innerHTML = "";
+}
+</script>
+
+</body>
+</html>
